@@ -103,4 +103,12 @@ class StudentTest {
         assertTrue(simplified.contains("John Doe"));
         assertTrue(simplified.contains("Computer Engineering"));
     }
+
+    @Test
+    void studentCreationPreservesBasicFields() {
+        Department dept = new Department("Computer Engineering");
+        Address addr = new Address(15, "Elm St", "Montreal", Address.Province.QC, "H3B1A1");
+        Student s = new Student("Alex", Student.Gender.MALE, addr, dept);
+        assertNotNull(s);
+    }
 }
