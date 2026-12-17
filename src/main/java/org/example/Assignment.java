@@ -10,6 +10,9 @@ import java.util.List;
 @Getter
 @Setter
 @EqualsAndHashCode
+/**
+ * Represents an academic assignment with a title, weight, and score.
+ */
 public class Assignment {
     private String assignmentId;
     private String assignmentName;
