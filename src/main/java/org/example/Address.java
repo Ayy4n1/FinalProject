@@ -9,6 +9,9 @@ import lombok.ToString;
 @Setter
 @ToString
 @EqualsAndHashCode
+/**
+ * Represents a mailing address and validates address fields.
+ */
 public class Address {
     private int streetNo;
     private String street;
